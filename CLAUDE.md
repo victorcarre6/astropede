@@ -1,0 +1,3 @@
+# Astropède
+
+@AGENTS.md
