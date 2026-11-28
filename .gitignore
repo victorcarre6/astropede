@@ -1,0 +1,26 @@
+# fichiers locaux et configuration privée
+.env
+.env.*
+!.env.example
+backend/esp/firmware/include/secrets.h
+
+# environnements, compilation et packaging
+.venv/
+.platformio/
+.pio/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+/build/
+/dist/
+
+# données, rapports et sauvegardes privés générés à l’exécution
+/data/
+
+# pré-version conservée localement comme source historique
+/tempo/
+
+# métadonnées macOS
+.DS_Store
+._*
